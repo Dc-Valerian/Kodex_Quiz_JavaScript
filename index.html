@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valerian Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🎮 Valerian Quiz App</h1>
+
+    <div id="quiz-container">
+      <div id="start-screen">
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <div id="quiz-screen" class="hidden">
+        <p id="progress"></p>
+        <p id="question"></p>
+        <div id="answers"></div>
+        <button id="next-btn" class="hidden">Next Question</button>
+      </div>
+
+      <div id="result-screen" class="hidden">
+        <p id="result"></p>
+        <p id="last-score"></p>
+        <button id="restart-btn">Play Again</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
